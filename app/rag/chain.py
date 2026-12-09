@@ -2,6 +2,7 @@ from functools import lru_cache
 
 from langchain_core.documents import Document
 from langchain_core.output_parsers import StrOutputParser
+from langsmith import traceable
 
 from app.llm.model import create_llm
 from app.rag.context import format_context
@@ -22,7 +23,15 @@ def get_rag_chain():
     return prompt | llm | StrOutputParser()
 
 
-def retrieve_documents(question: str, k: int = 3) -> list[Document]:
+@traceable(
+    name="retrieve_documents",
+    run_type="retriever",
+)
+def retrieve_documents(
+    question: str,
+    k: int = 3,
+) -> list[Document]:
+
     vectorstore = get_vectorstore()
 
     return vectorstore.similarity_search(
@@ -31,6 +40,10 @@ def retrieve_documents(question: str, k: int = 3) -> list[Document]:
     )
 
 
+@traceable(
+    name="generate_answer",
+    run_type="chain",
+)
 def generate_answer(
     question: str,
     documents: list[Document],
@@ -38,10 +51,11 @@ def generate_answer(
     """
     Generate an answer using only the supplied documents.
 
-    Retrieval and grading are intentionally handled outside this
-    function so the same generation logic can be reused by both
-    baseline RAG and corrective RAG.
+    Retrieval and grading are intentionally handled outside
+    this function so the same generation logic can be reused
+    by both baseline RAG and corrective RAG.
     """
+
     context = format_context(documents)
 
     chain = get_rag_chain()
@@ -54,24 +68,22 @@ def generate_answer(
     )
 
 
+@traceable(
+    name="baseline_rag",
+    run_type="chain",
+)
 def answer_question(
     question: str,
     k: int = 3,
 ) -> dict:
     """
     Baseline RAG pipeline:
-
-    retrieve → generate
+    retrieve -> generate
     """
-    documents = retrieve_documents(
-        question,
-        k=k,
-    )
 
-    answer = generate_answer(
-        question,
-        documents,
-    )
+    documents = retrieve_documents(question, k=k)
+
+    answer = generate_answer(question, documents)
 
     answered = NOT_FOUND_MESSAGE not in answer
 
