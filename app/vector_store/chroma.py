@@ -137,3 +137,95 @@ def add_chunks(
             )
 
     return ids
+
+
+def list_documents(
+    vectorstore: Chroma,
+) -> list[dict]:
+    """
+    List indexed documents grouped by source filename.
+    """
+
+    stored_data = vectorstore.get(
+        include=["metadatas"],
+    )
+
+    metadata_list = (
+        stored_data["metadatas"] or []
+    )
+
+    documents = {}
+
+    for metadata in metadata_list:
+
+        source = metadata["source"]
+
+        document_type = metadata["type"]
+
+        if source not in documents:
+
+            documents[source] = {
+                "source": source,
+                "document_type": document_type,
+                "chunk_count": 0,
+            }
+
+        documents[source]["chunk_count"] += 1
+
+    return sorted(
+        documents.values(),
+        key=lambda document: document["source"],
+    )
+
+
+def get_document_chunk_ids(
+    vectorstore: Chroma,
+    source: str,
+) -> list[str]:
+    """
+    Return all chunk IDs belonging to a source.
+    """
+
+    stored_data = vectorstore.get(
+        where={"source": source},
+        include=[],
+    )
+
+    return stored_data["ids"]
+
+
+def delete_document(
+    vectorstore: Chroma,
+    source: str,
+) -> int:
+    """
+    Delete all chunks belonging to a source.
+
+    Returns the number of deleted chunks.
+
+    Returns zero if the source does not exist.
+    """
+
+    chunk_ids = get_document_chunk_ids(
+        vectorstore,
+        source,
+    )
+
+    if not chunk_ids:
+        return 0
+
+    vectorstore.delete(
+        ids=chunk_ids,
+    )
+
+    remaining_ids = get_document_chunk_ids(
+        vectorstore,
+        source,
+    )
+
+    if remaining_ids:
+        raise RuntimeError(
+            "Document deletion was incomplete."
+        )
+
+    return len(chunk_ids)

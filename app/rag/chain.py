@@ -72,18 +72,32 @@ def generate_answer(
     name="baseline_rag",
     run_type="chain",
 )
+
 def answer_question(
     question: str,
     k: int = 3,
 ) -> dict:
-    """
-    Baseline RAG pipeline:
-    retrieve -> generate
-    """
 
-    documents = retrieve_documents(question, k=k)
+    documents = retrieve_documents(
+        question,
+        k=k,
+    )
 
-    answer = generate_answer(question, documents)
+    # Avoid unnecessary LLM calls when
+    # the knowledge base returns no documents.
+
+    if not documents:
+
+        return {
+            "answer": NOT_FOUND_MESSAGE,
+            "answered": False,
+            "documents": [],
+        }
+
+    answer = generate_answer(
+        question,
+        documents,
+    )
 
     answered = NOT_FOUND_MESSAGE not in answer
 
@@ -92,3 +106,4 @@ def answer_question(
         "answered": answered,
         "documents": documents if answered else [],
     }
+

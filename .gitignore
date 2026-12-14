@@ -28,3 +28,33 @@ vectorstore/
 # OS
 .DS_Store
 Thumbs.db
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data
+vectorstore/
+
+# Temporary test files
+temporary_test_document.pdf
+
+# IDE
+.vscode/
+.idea/
