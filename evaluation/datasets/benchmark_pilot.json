@@ -1,0 +1,233 @@
+{
+  "name": "Academic Knowledge Assistant Benchmark",
+  "version": "1.0-pilot",
+  "corpus_fingerprint": "c6cebc62ece61dc6f3fa95ba1e27f3ed2d89fcd3545f04239a6b64883438d84e",
+  "corpus_chunk_count": 76,
+  "questions": [
+    {
+      "id": "NET001",
+      "question": "How does TCP slow start increase cwnd?",
+      "category": "conceptual",
+      "domain": "computer_networks",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "The window initially starts at one MSS and increases by one MSS per ACK, resulting in exponential growth.",
+      "required_facts": [
+        "Initial cwnd is one MSS",
+        "Increase by one MSS per ACK",
+        "Exponential growth"
+      ],
+      "relevant_chunk_ids": [
+        "congestion_control.pdf::chunk_3",
+        "congestion_control.pdf::chunk_4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "NET002",
+      "question": "What is the difference between congestion control and flow control?",
+      "category": "comparison",
+      "domain": "computer_networks",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Congestion control addresses excessive traffic offered to the network by senders. Flow control prevents a sender from overwhelming its receiver.",
+      "required_facts": [
+        "Congestion control protects network capacity",
+        "Flow control protects the receiver"
+      ],
+      "relevant_chunk_ids": [
+        "congestion_control.pdf::chunk_0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "NET003",
+      "question": "What are the costs of congestion described in the TCP notes?",
+      "category": "conceptual",
+      "domain": "computer_networks",
+      "difficulty": "medium",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Congestion increases delay, causes packet loss and retransmissions, reduces effective throughput, and wastes upstream transmission capacity and buffering.",
+      "required_facts": [
+        "Increased delay",
+        "Packet loss and retransmissions",
+        "Reduced effective throughput",
+        "Wasted upstream resources"
+      ],
+      "relevant_chunk_ids": [
+        "congestion_control.pdf::chunk_0",
+        "congestion_control.pdf::chunk_1",
+        "congestion_control.pdf::chunk_2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "NET004",
+      "question": "How do slow start and congestion avoidance differ in their window growth?",
+      "category": "comparison",
+      "domain": "computer_networks",
+      "difficulty": "medium",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Slow start increases cwnd exponentially, whereas congestion avoidance increases it linearly by approximately one MSS per RTT.",
+      "required_facts": [
+        "Exponential growth in slow start",
+        "Linear growth in congestion avoidance",
+        "One MSS per RTT during congestion avoidance"
+      ],
+      "relevant_chunk_ids": [
+        "congestion_control.pdf::chunk_3",
+        "congestion_control.pdf::chunk_4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "NET005",
+      "question": "What inconsistent MSS values appear in Problem 2 of the TCP notes?",
+      "category": "conceptual",
+      "domain": "computer_networks",
+      "difficulty": "hard",
+      "evidence_type": "contradictory",
+      "expected_answerable": true,
+      "reference_answer": "The problem statement specifies an MSS of 1 KB, while the solution specifies an MSS of 2 KB. These values conflict.",
+      "required_facts": [
+        "Problem statement specifies 1 KB",
+        "Solution specifies 2 KB",
+        "Explicit acknowledgment of inconsistency"
+      ],
+      "relevant_chunk_ids": [
+        "congestion_control.pdf::chunk_10"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DATA001",
+      "question": "What are the four NOIR measurement scales?",
+      "category": "factual",
+      "domain": "data_analytics",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Nominal, ordinal, interval and ratio.",
+      "required_facts": [
+        "Nominal",
+        "Ordinal",
+        "Interval",
+        "Ratio"
+      ],
+      "relevant_chunk_ids": [
+        "02DataCategorization.pdf::chunk_1"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DATA002",
+      "question": "What is a binary variable?",
+      "category": "factual",
+      "domain": "data_analytics",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "A nominal variable with exactly two mutually exclusive categories and no logical ordering.",
+      "required_facts": [
+        "Exactly two categories",
+        "Mutually exclusive categories",
+        "No logical ordering"
+      ],
+      "relevant_chunk_ids": [
+        "02DataCategorization.pdf::chunk_2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DATA003",
+      "question": "Which measures of central tendency can be used on ordinal data?",
+      "category": "factual",
+      "domain": "data_analytics",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Mode and median.",
+      "required_facts": [
+        "Mode",
+        "Median"
+      ],
+      "relevant_chunk_ids": [
+        "02DataCategorization.pdf::chunk_3"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DATA004",
+      "question": "What distinguishes ratio data from interval data?",
+      "category": "comparison",
+      "domain": "data_analytics",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "Ratio data has a meaningful zero and supports meaningful ratios between nonzero values, unlike interval data.",
+      "required_facts": [
+        "Meaningful zero",
+        "Meaningful ratios"
+      ],
+      "relevant_chunk_ids": [
+        "02DataCategorization.pdf::chunk_1",
+        "02DataCategorization.pdf::chunk_4"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "IMG001",
+      "question": "Which three model abbreviations appear in the confusion matrix image title?",
+      "category": "image_ocr",
+      "domain": "machine_learning",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "CNN, RAG and GAT.",
+      "required_facts": [
+        "CNN",
+        "RAG",
+        "GAT"
+      ],
+      "relevant_chunk_ids": [
+        "confusion_matrix.png::chunk_0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "IMG002",
+      "question": "Which two representations are named in the superpixel visualization image?",
+      "category": "image_ocr",
+      "domain": "machine_learning",
+      "difficulty": "easy",
+      "evidence_type": "direct",
+      "expected_answerable": true,
+      "reference_answer": "SLIC Superpixel Regions and Region Adjacency Graph.",
+      "required_facts": [
+        "SLIC Superpixel Regions",
+        "Region Adjacency Graph"
+      ],
+      "relevant_chunk_ids": [
+        "rag_visualization.png::chunk_0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "UNS001",
+      "question": "What is the capital city of France?",
+      "category": "unsupported",
+      "domain": "general_knowledge",
+      "difficulty": "easy",
+      "evidence_type": "insufficient",
+      "expected_answerable": false,
+      "reference_answer": null,
+      "required_facts": [],
+      "relevant_chunk_ids": [],
+      "notes": ""
+    }
+  ]
+}

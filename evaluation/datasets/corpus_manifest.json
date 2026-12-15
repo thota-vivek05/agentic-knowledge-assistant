@@ -1,0 +1,896 @@
+{
+  "corpus_version": "1.0",
+  "corpus_hash": "c6cebc62ece61dc6f3fa95ba1e27f3ed2d89fcd3545f04239a6b64883438d84e",
+  "total_documents": 10,
+  "total_chunks": 76,
+  "documents": [
+    {
+      "source": "01Introduction.pdf",
+      "document_type": "pdf",
+      "chunk_count": 5
+    },
+    {
+      "source": "02DataCategorization.pdf",
+      "document_type": "pdf",
+      "chunk_count": 5
+    },
+    {
+      "source": "03MultidimensionalDataModel.pdf",
+      "document_type": "pdf",
+      "chunk_count": 4
+    },
+    {
+      "source": "5. Nomalization- Navathe.pdf",
+      "document_type": "pdf",
+      "chunk_count": 12
+    },
+    {
+      "source": "DBMS!.pdf",
+      "document_type": "pdf",
+      "chunk_count": 14
+    },
+    {
+      "source": "OOP L6.pdf",
+      "document_type": "pdf",
+      "chunk_count": 4
+    },
+    {
+      "source": "Operating System!.pdf",
+      "document_type": "pdf",
+      "chunk_count": 19
+    },
+    {
+      "source": "confusion_matrix.png",
+      "document_type": "image",
+      "chunk_count": 1
+    },
+    {
+      "source": "congestion_control.pdf",
+      "document_type": "pdf",
+      "chunk_count": 11
+    },
+    {
+      "source": "rag_visualization.png",
+      "document_type": "image",
+      "chunk_count": 1
+    }
+  ],
+  "chunks": [
+    {
+      "id": "01Introduction.pdf::chunk_0",
+      "source": "01Introduction.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 7,
+      "start_index": 0,
+      "end_index": 2202,
+      "document_type": "pdf",
+      "text_hash": "c840fcfe669c46c2b06cb6fe4235aa34d8927eb2990ba4e3f37ab88436b81352"
+    },
+    {
+      "id": "01Introduction.pdf::chunk_1",
+      "source": "01Introduction.pdf",
+      "chunk_index": 1,
+      "start_page": 6,
+      "end_page": 13,
+      "start_index": 1863,
+      "end_index": 4195,
+      "document_type": "pdf",
+      "text_hash": "45ecdc66d4e411cf0b2a13551b45db7032dba5658c4628a37851f6751303bc28"
+    },
+    {
+      "id": "01Introduction.pdf::chunk_2",
+      "source": "01Introduction.pdf",
+      "chunk_index": 2,
+      "start_page": 13,
+      "end_page": 16,
+      "start_index": 3924,
+      "end_index": 6222,
+      "document_type": "pdf",
+      "text_hash": "c8413b2b7ad1939ea8bb0db4cefd8ace32f44e65ffa745a4a3db8ba16770ddc6"
+    },
+    {
+      "id": "01Introduction.pdf::chunk_3",
+      "source": "01Introduction.pdf",
+      "chunk_index": 3,
+      "start_page": 17,
+      "end_page": 23,
+      "start_index": 6224,
+      "end_index": 8610,
+      "document_type": "pdf",
+      "text_hash": "c8609e11bd3d72600c84adb446624b5be0294c95c9ca1a3ab61143f93fd78d04"
+    },
+    {
+      "id": "01Introduction.pdf::chunk_4",
+      "source": "01Introduction.pdf",
+      "chunk_index": 4,
+      "start_page": 23,
+      "end_page": 28,
+      "start_index": 8351,
+      "end_index": 10588,
+      "document_type": "pdf",
+      "text_hash": "6c90646b094715ee2a350bdcf6621844c6e5a5dec32b5041efaba46b4389f6fd"
+    },
+    {
+      "id": "02DataCategorization.pdf::chunk_0",
+      "source": "02DataCategorization.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 9,
+      "start_index": 0,
+      "end_index": 2167,
+      "document_type": "pdf",
+      "text_hash": "5cd739b2c197a651ff40fc1eaf144a47391d54c72261943eee94be387bfc23c7"
+    },
+    {
+      "id": "02DataCategorization.pdf::chunk_1",
+      "source": "02DataCategorization.pdf",
+      "chunk_index": 1,
+      "start_page": 9,
+      "end_page": 13,
+      "start_index": 1883,
+      "end_index": 4021,
+      "document_type": "pdf",
+      "text_hash": "986807c690f94cbc32e2aedc5636e6098e04fe109f431a92488e663fd6c44a7f"
+    },
+    {
+      "id": "02DataCategorization.pdf::chunk_2",
+      "source": "02DataCategorization.pdf",
+      "chunk_index": 2,
+      "start_page": 14,
+      "end_page": 17,
+      "start_index": 4023,
+      "end_index": 5801,
+      "document_type": "pdf",
+      "text_hash": "a6070c568b1487dcee156bc81f109539fbfb051e30a385377fc01ff9b404afd3"
+    },
+    {
+      "id": "02DataCategorization.pdf::chunk_3",
+      "source": "02DataCategorization.pdf",
+      "chunk_index": 3,
+      "start_page": 18,
+      "end_page": 21,
+      "start_index": 5803,
+      "end_index": 7822,
+      "document_type": "pdf",
+      "text_hash": "c5f133aead222dfffa6ab1f2cc0caef6a193c0becd4497eb78ef9a93ddb3013b"
+    },
+    {
+      "id": "02DataCategorization.pdf::chunk_4",
+      "source": "02DataCategorization.pdf",
+      "chunk_index": 4,
+      "start_page": 21,
+      "end_page": 25,
+      "start_index": 7601,
+      "end_index": 9313,
+      "document_type": "pdf",
+      "text_hash": "0513d1bf6871652d4b04b906d309dd05f803cfe03cf25da3305b12177313646e"
+    },
+    {
+      "id": "03MultidimensionalDataModel.pdf::chunk_0",
+      "source": "03MultidimensionalDataModel.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 11,
+      "start_index": 0,
+      "end_index": 2360,
+      "document_type": "pdf",
+      "text_hash": "6cae4f28a3b576064c80e32ae1f301e406f9621a9bb42d9fb24b615401af410e"
+    },
+    {
+      "id": "03MultidimensionalDataModel.pdf::chunk_1",
+      "source": "03MultidimensionalDataModel.pdf",
+      "chunk_index": 1,
+      "start_page": 10,
+      "end_page": 15,
+      "start_index": 2092,
+      "end_index": 4213,
+      "document_type": "pdf",
+      "text_hash": "599c3b1ea1154967548ee4857ce232e2e76d96a6de99958177689e7b4fe7f7c0"
+    },
+    {
+      "id": "03MultidimensionalDataModel.pdf::chunk_2",
+      "source": "03MultidimensionalDataModel.pdf",
+      "chunk_index": 2,
+      "start_page": 15,
+      "end_page": 20,
+      "start_index": 3895,
+      "end_index": 6110,
+      "document_type": "pdf",
+      "text_hash": "dafccaa91b25d34267f5e659acf3323e77a726363e79be93f5aa5ffba39d48ed"
+    },
+    {
+      "id": "03MultidimensionalDataModel.pdf::chunk_3",
+      "source": "03MultidimensionalDataModel.pdf",
+      "chunk_index": 3,
+      "start_page": 18,
+      "end_page": 21,
+      "start_index": 5758,
+      "end_index": 6388,
+      "document_type": "pdf",
+      "text_hash": "bbc5a9fb2d8d55dc4c098db1625fb3a710bda5b2feac2f7ce05d10ffd229473b"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_0",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 6,
+      "start_index": 0,
+      "end_index": 1939,
+      "document_type": "pdf",
+      "text_hash": "abf91667d664e4b85afbe8068a5ef47cc8478c948e08202abcb0a7e6eca6ab02"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_1",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 1,
+      "start_page": 7,
+      "end_page": 12,
+      "start_index": 1941,
+      "end_index": 4154,
+      "document_type": "pdf",
+      "text_hash": "2e8991cfdd881278fad4fc7fc83ed765e74bcddb57d611d4200f0d915113d991"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_10",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 10,
+      "start_page": 56,
+      "end_page": 60,
+      "start_index": 20232,
+      "end_index": 22333,
+      "document_type": "pdf",
+      "text_hash": "78027f0504bf55d1bb9d0c993d352cf9416ca23576d439929eae2a24153ea5f4"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_11",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 11,
+      "start_page": 61,
+      "end_page": 61,
+      "start_index": 22335,
+      "end_index": 22709,
+      "document_type": "pdf",
+      "text_hash": "54cbaff6ebf586e55a5a09ec3a43d0e017f84b2f8d9136b4a784e2a27c3f5ee7"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_2",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 2,
+      "start_page": 13,
+      "end_page": 19,
+      "start_index": 4156,
+      "end_index": 6318,
+      "document_type": "pdf",
+      "text_hash": "d368f57f16f335367f6b4617a7ea859c61c5ec325b87a4dfb063a2ae5bfdf014"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_3",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 3,
+      "start_page": 19,
+      "end_page": 24,
+      "start_index": 6151,
+      "end_index": 8381,
+      "document_type": "pdf",
+      "text_hash": "3333d32a5938de46d708843b05861ea1558d22a27db4c6cea28ae7da0feb12aa"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_4",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 4,
+      "start_page": 24,
+      "end_page": 28,
+      "start_index": 8029,
+      "end_index": 10252,
+      "document_type": "pdf",
+      "text_hash": "cb62d2b9c8a02e6455f82a5dc36262acf5b783d65ff0842333cbc530bec5e4d2"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_5",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 5,
+      "start_page": 29,
+      "end_page": 33,
+      "start_index": 10254,
+      "end_index": 12289,
+      "document_type": "pdf",
+      "text_hash": "aa217147674885de2cebda89c567e25a6382ce4372a5a3be5d73b5a28583a066"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_6",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 6,
+      "start_page": 34,
+      "end_page": 39,
+      "start_index": 12291,
+      "end_index": 14400,
+      "document_type": "pdf",
+      "text_hash": "755ef248e2de024eefb2c7f2ce0a87ecc56167402e383f8b4ebb005f4e8a15e5"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_7",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 7,
+      "start_page": 38,
+      "end_page": 44,
+      "start_index": 14176,
+      "end_index": 16156,
+      "document_type": "pdf",
+      "text_hash": "72984013ccc2ee2cfa0337a0c439b3eeae95b4f137ca67ef7a5a8e7a153a430b"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_8",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 8,
+      "start_page": 45,
+      "end_page": 51,
+      "start_index": 16158,
+      "end_index": 18483,
+      "document_type": "pdf",
+      "text_hash": "8703623d1962eb3e93af6b3bda8a7bcf266498cc8c6af733c0a21aa520063c60"
+    },
+    {
+      "id": "5. Nomalization- Navathe.pdf::chunk_9",
+      "source": "5. Nomalization- Navathe.pdf",
+      "chunk_index": 9,
+      "start_page": 51,
+      "end_page": 55,
+      "start_index": 18207,
+      "end_index": 20230,
+      "document_type": "pdf",
+      "text_hash": "297da63a1fc3d7fc264d7a8031833d20a9ec3ff1efaef208655eac3ddc07e69e"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_0",
+      "source": "DBMS!.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 5,
+      "start_index": 0,
+      "end_index": 2378,
+      "document_type": "pdf",
+      "text_hash": "9bf4b1018231f87b2a8a8e403ceaf13b4fee8a39ff7a63c28adf1382b56d49cf"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_1",
+      "source": "DBMS!.pdf",
+      "chunk_index": 1,
+      "start_page": 5,
+      "end_page": 10,
+      "start_index": 2055,
+      "end_index": 4322,
+      "document_type": "pdf",
+      "text_hash": "67a8e9806229beeddec7039dc8be81a8b3f2a9d5969bafe96d6e95182cabadb2"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_10",
+      "source": "DBMS!.pdf",
+      "chunk_index": 10,
+      "start_page": 36,
+      "end_page": 40,
+      "start_index": 20188,
+      "end_index": 22556,
+      "document_type": "pdf",
+      "text_hash": "1feaff4fd503f5f239478d653dd81eef735b30c20f42111fd854208f9e7bf4a2"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_11",
+      "source": "DBMS!.pdf",
+      "chunk_index": 11,
+      "start_page": 40,
+      "end_page": 44,
+      "start_index": 22246,
+      "end_index": 24475,
+      "document_type": "pdf",
+      "text_hash": "ad1b0b53f11c6d9e5172c321f6b3470f0fd4206f4e4bba00b207d5cc5c396967"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_12",
+      "source": "DBMS!.pdf",
+      "chunk_index": 12,
+      "start_page": 44,
+      "end_page": 47,
+      "start_index": 24149,
+      "end_index": 26539,
+      "document_type": "pdf",
+      "text_hash": "21c0d8f9f1bcff83988a48edf517307ffc3e35a3b445372805663253cf17ecd1"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_13",
+      "source": "DBMS!.pdf",
+      "chunk_index": 13,
+      "start_page": 46,
+      "end_page": 52,
+      "start_index": 26196,
+      "end_index": 28495,
+      "document_type": "pdf",
+      "text_hash": "d964c19c6432b312be31cea3c21c128c9dfc869c335a44e0b304e8df7b9c847b"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_2",
+      "source": "DBMS!.pdf",
+      "chunk_index": 2,
+      "start_page": 9,
+      "end_page": 14,
+      "start_index": 3989,
+      "end_index": 6311,
+      "document_type": "pdf",
+      "text_hash": "bd806a2b2030cfda7a2c7380fee4ce1a6cb08033e6957782a79c57b8149140f5"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_3",
+      "source": "DBMS!.pdf",
+      "chunk_index": 3,
+      "start_page": 13,
+      "end_page": 16,
+      "start_index": 6037,
+      "end_index": 8409,
+      "document_type": "pdf",
+      "text_hash": "c172fe69c3d0118fdaa424db37a1a983eb78fa7902fc07cfababcfadd8f6f44b"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_4",
+      "source": "DBMS!.pdf",
+      "chunk_index": 4,
+      "start_page": 16,
+      "end_page": 19,
+      "start_index": 8063,
+      "end_index": 10456,
+      "document_type": "pdf",
+      "text_hash": "b66b8bb0dd9c219c922f8f45b0b4ad1148ffb4977f5e5c528645776074eb88e8"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_5",
+      "source": "DBMS!.pdf",
+      "chunk_index": 5,
+      "start_page": 19,
+      "end_page": 22,
+      "start_index": 10100,
+      "end_index": 12453,
+      "document_type": "pdf",
+      "text_hash": "a3560ba7104375a8908c33f75faa46a1fb88f4771cd9542cd9a0f843047405ca"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_6",
+      "source": "DBMS!.pdf",
+      "chunk_index": 6,
+      "start_page": 22,
+      "end_page": 25,
+      "start_index": 12186,
+      "end_index": 14491,
+      "document_type": "pdf",
+      "text_hash": "91ab5638a3edc50b1e6f1dc6df64a6bc6251ba754add20fc971db2aeb6d1e681"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_7",
+      "source": "DBMS!.pdf",
+      "chunk_index": 7,
+      "start_page": 25,
+      "end_page": 29,
+      "start_index": 14147,
+      "end_index": 16508,
+      "document_type": "pdf",
+      "text_hash": "e95a9395b89c8d04db12e7f354506598e7a7e6b52c3ae5e5ca91788475ef2246"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_8",
+      "source": "DBMS!.pdf",
+      "chunk_index": 8,
+      "start_page": 29,
+      "end_page": 33,
+      "start_index": 16171,
+      "end_index": 18521,
+      "document_type": "pdf",
+      "text_hash": "2a58fa4e8cac8d902db13dfe26f6d7f908ba750309c6fde285c4620476d55f40"
+    },
+    {
+      "id": "DBMS!.pdf::chunk_9",
+      "source": "DBMS!.pdf",
+      "chunk_index": 9,
+      "start_page": 32,
+      "end_page": 36,
+      "start_index": 18199,
+      "end_index": 20535,
+      "document_type": "pdf",
+      "text_hash": "65cfe8d373e5f893783fd7a04e8c38ef7fb66ec6fd151249247a2c294d646d1f"
+    },
+    {
+      "id": "OOP L6.pdf::chunk_0",
+      "source": "OOP L6.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 8,
+      "start_index": 0,
+      "end_index": 2270,
+      "document_type": "pdf",
+      "text_hash": "8aa0b0d67e94e98dbfe5a13eb07375031da3aae4406bcf715c55c1011df4bc30"
+    },
+    {
+      "id": "OOP L6.pdf::chunk_1",
+      "source": "OOP L6.pdf",
+      "chunk_index": 1,
+      "start_page": 9,
+      "end_page": 15,
+      "start_index": 2272,
+      "end_index": 4525,
+      "document_type": "pdf",
+      "text_hash": "b511b7dd6683b86b98bc575b1f75ef7e35c631b32b6989a8ea0aa95a32e11037"
+    },
+    {
+      "id": "OOP L6.pdf::chunk_2",
+      "source": "OOP L6.pdf",
+      "chunk_index": 2,
+      "start_page": 16,
+      "end_page": 21,
+      "start_index": 4527,
+      "end_index": 6796,
+      "document_type": "pdf",
+      "text_hash": "ec544fb5d2faf9567e4be355d125042a42591eacc673b689f145e41641a323ab"
+    },
+    {
+      "id": "OOP L6.pdf::chunk_3",
+      "source": "OOP L6.pdf",
+      "chunk_index": 3,
+      "start_page": 21,
+      "end_page": 25,
+      "start_index": 6460,
+      "end_index": 8109,
+      "document_type": "pdf",
+      "text_hash": "c710472ea5fd2c972967ca0290f060999d421b5f0a03ebea50ca40647298b455"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_0",
+      "source": "Operating System!.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 6,
+      "start_index": 0,
+      "end_index": 2310,
+      "document_type": "pdf",
+      "text_hash": "2f896c19cdadeb219598281465d5670cf109473cf4867f5b772b28d6680f8963"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_1",
+      "source": "Operating System!.pdf",
+      "chunk_index": 1,
+      "start_page": 5,
+      "end_page": 11,
+      "start_index": 1956,
+      "end_index": 4304,
+      "document_type": "pdf",
+      "text_hash": "c29b7f275a1d70e1aea52d16c9fdfe652c2e05bcfed013a94d9f9d5df71ccd36"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_10",
+      "source": "Operating System!.pdf",
+      "chunk_index": 10,
+      "start_page": 39,
+      "end_page": 43,
+      "start_index": 20049,
+      "end_index": 22434,
+      "document_type": "pdf",
+      "text_hash": "eed148d04bce0c8bd6bd53deec751a50e6c641555e1a396ecf0b730b1aef0d9e"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_11",
+      "source": "Operating System!.pdf",
+      "chunk_index": 11,
+      "start_page": 43,
+      "end_page": 49,
+      "start_index": 22082,
+      "end_index": 24456,
+      "document_type": "pdf",
+      "text_hash": "e776ef007bba6ee950b293ca01d4c2b3d458e524c11f542731852ef5864f6052"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_12",
+      "source": "Operating System!.pdf",
+      "chunk_index": 12,
+      "start_page": 49,
+      "end_page": 55,
+      "start_index": 24140,
+      "end_index": 26489,
+      "document_type": "pdf",
+      "text_hash": "e79699d7ba20e3ff46980b5d24ba020242dcb7d1c6edfac504c395006bb303c3"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_13",
+      "source": "Operating System!.pdf",
+      "chunk_index": 13,
+      "start_page": 55,
+      "end_page": 61,
+      "start_index": 26184,
+      "end_index": 28569,
+      "document_type": "pdf",
+      "text_hash": "afcf000b7ca0fb78f13bfcf6387fb9f0b249f431800a6f898f89a943a1e7b375"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_14",
+      "source": "Operating System!.pdf",
+      "chunk_index": 14,
+      "start_page": 61,
+      "end_page": 67,
+      "start_index": 28292,
+      "end_index": 30683,
+      "document_type": "pdf",
+      "text_hash": "8b10fc5af1fb0a38f1bbad7c7b405b7c24d854daf57d7c3d74e7fbadd7dc3f87"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_15",
+      "source": "Operating System!.pdf",
+      "chunk_index": 15,
+      "start_page": 66,
+      "end_page": 72,
+      "start_index": 30339,
+      "end_index": 32703,
+      "document_type": "pdf",
+      "text_hash": "24f882f9f7e494cc9f3a57c2d337747120c184696a825ccc6a3ebf8403af5b1c"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_16",
+      "source": "Operating System!.pdf",
+      "chunk_index": 16,
+      "start_page": 71,
+      "end_page": 79,
+      "start_index": 32376,
+      "end_index": 34742,
+      "document_type": "pdf",
+      "text_hash": "62e7954d75b511a937dc6a859d3b283eb0f278d63ee82368bccb09c7277e091a"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_17",
+      "source": "Operating System!.pdf",
+      "chunk_index": 17,
+      "start_page": 78,
+      "end_page": 83,
+      "start_index": 34430,
+      "end_index": 36808,
+      "document_type": "pdf",
+      "text_hash": "8da73df37b80f6e89448a57991cd4926547886b8ee816493c2acfb4a8ec7cd8a"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_18",
+      "source": "Operating System!.pdf",
+      "chunk_index": 18,
+      "start_page": 83,
+      "end_page": 85,
+      "start_index": 36490,
+      "end_index": 37611,
+      "document_type": "pdf",
+      "text_hash": "967cd9a4728c88022a6bc199d8849508531aeec7c426c986445fc5d123414016"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_2",
+      "source": "Operating System!.pdf",
+      "chunk_index": 2,
+      "start_page": 10,
+      "end_page": 14,
+      "start_index": 3963,
+      "end_index": 6352,
+      "document_type": "pdf",
+      "text_hash": "487cc63e2323185bb3598a14f080701509d391ad4155a0178a9eba31365a786d"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_3",
+      "source": "Operating System!.pdf",
+      "chunk_index": 3,
+      "start_page": 14,
+      "end_page": 19,
+      "start_index": 6001,
+      "end_index": 8394,
+      "document_type": "pdf",
+      "text_hash": "8964218b7c05bc7394a56f4d4130f536eba82c85ed1d00d00de8f6cea6663fe3"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_4",
+      "source": "Operating System!.pdf",
+      "chunk_index": 4,
+      "start_page": 18,
+      "end_page": 23,
+      "start_index": 8044,
+      "end_index": 10246,
+      "document_type": "pdf",
+      "text_hash": "d8e2b16c80fc3ccd4c6987333a6a87ff163e9cb48912a7fc546c4b094d965b30"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_5",
+      "source": "Operating System!.pdf",
+      "chunk_index": 5,
+      "start_page": 23,
+      "end_page": 27,
+      "start_index": 9925,
+      "end_index": 12293,
+      "document_type": "pdf",
+      "text_hash": "f04776465d8a5efec8fb39902ae3582bba80a9ad6251847f899cb4c891756d2e"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_6",
+      "source": "Operating System!.pdf",
+      "chunk_index": 6,
+      "start_page": 27,
+      "end_page": 31,
+      "start_index": 11997,
+      "end_index": 14387,
+      "document_type": "pdf",
+      "text_hash": "10cfacc4844434c18ec0480fdc46b0cecd88cbf5c0676cb4d82e2cb0585bf108"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_7",
+      "source": "Operating System!.pdf",
+      "chunk_index": 7,
+      "start_page": 30,
+      "end_page": 33,
+      "start_index": 14030,
+      "end_index": 16381,
+      "document_type": "pdf",
+      "text_hash": "530ba1d9f03da234a8225307364b7c0acfce37502e66c4104a85fe18035bc914"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_8",
+      "source": "Operating System!.pdf",
+      "chunk_index": 8,
+      "start_page": 33,
+      "end_page": 36,
+      "start_index": 16028,
+      "end_index": 18390,
+      "document_type": "pdf",
+      "text_hash": "b0856bc67a46ba4875b7f1f4cdeaadac7c4b0ba7eb703e0915bd1f41cff14e39"
+    },
+    {
+      "id": "Operating System!.pdf::chunk_9",
+      "source": "Operating System!.pdf",
+      "chunk_index": 9,
+      "start_page": 35,
+      "end_page": 40,
+      "start_index": 18052,
+      "end_index": 20302,
+      "document_type": "pdf",
+      "text_hash": "3ec4ba1fb9ad4da9e1ac17c43fa4b0d1a2c6a9b507c8cd9847bdd9a05a830727"
+    },
+    {
+      "id": "confusion_matrix.png::chunk_0",
+      "source": "confusion_matrix.png",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 1,
+      "start_index": 0,
+      "end_index": 298,
+      "document_type": "image",
+      "text_hash": "d3a374e2244de20557231e25bbe53e77737302cfe706ca1d690bc44f685f7196"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_0",
+      "source": "congestion_control.pdf",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 6,
+      "start_index": 0,
+      "end_index": 1918,
+      "document_type": "pdf",
+      "text_hash": "9b97039ffd8928725798d8b01d1a7da4a96210e6b1dea3fdcf99dd03d5adf0b3"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_1",
+      "source": "congestion_control.pdf",
+      "chunk_index": 1,
+      "start_page": 7,
+      "end_page": 10,
+      "start_index": 1920,
+      "end_index": 4201,
+      "document_type": "pdf",
+      "text_hash": "2ae56744353ba526ba26057d4817121fb4a2c861e181d34f8d7bdae4cd00d7d4"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_10",
+      "source": "congestion_control.pdf",
+      "chunk_index": 10,
+      "start_page": 40,
+      "end_page": 45,
+      "start_index": 18937,
+      "end_index": 20596,
+      "document_type": "pdf",
+      "text_hash": "ad437e9b838b06c0e6102014296a563d1812e0a5313810447a31a89ad9a84f85"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_2",
+      "source": "congestion_control.pdf",
+      "chunk_index": 2,
+      "start_page": 11,
+      "end_page": 17,
+      "start_index": 4203,
+      "end_index": 6584,
+      "document_type": "pdf",
+      "text_hash": "a369c7434fae82dabe164348f6343b0537f585fb75b27aa15f3736a5c834a7c2"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_3",
+      "source": "congestion_control.pdf",
+      "chunk_index": 3,
+      "start_page": 17,
+      "end_page": 24,
+      "start_index": 6234,
+      "end_index": 8573,
+      "document_type": "pdf",
+      "text_hash": "d3e5badd709da10ba4d71a42755622bd110c131b9a146ab86ee2afc1781e55c7"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_4",
+      "source": "congestion_control.pdf",
+      "chunk_index": 4,
+      "start_page": 24,
+      "end_page": 26,
+      "start_index": 8236,
+      "end_index": 10562,
+      "document_type": "pdf",
+      "text_hash": "88f5cd924facd7a93d0dd8d743551cfece98ad1faa875d5aa3bc0b14377a2078"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_5",
+      "source": "congestion_control.pdf",
+      "chunk_index": 5,
+      "start_page": 26,
+      "end_page": 30,
+      "start_index": 10318,
+      "end_index": 12108,
+      "document_type": "pdf",
+      "text_hash": "7b9aa3d8bf3471a908ed01dba693689224e742615b080e5c099dc5d96f4fb380"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_6",
+      "source": "congestion_control.pdf",
+      "chunk_index": 6,
+      "start_page": 29,
+      "end_page": 31,
+      "start_index": 11794,
+      "end_index": 13695,
+      "document_type": "pdf",
+      "text_hash": "4a2a67c5d050ce9dbdb27a3105f5f74d97d1f5031f0eb85cfd9e626db2bfa568"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_7",
+      "source": "congestion_control.pdf",
+      "chunk_index": 7,
+      "start_page": 31,
+      "end_page": 35,
+      "start_index": 13363,
+      "end_index": 15635,
+      "document_type": "pdf",
+      "text_hash": "5b7bac06b774c5c5bfd45b0a52af306a7487fe70b99b73e0e5c660f90995fba5"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_8",
+      "source": "congestion_control.pdf",
+      "chunk_index": 8,
+      "start_page": 35,
+      "end_page": 37,
+      "start_index": 15406,
+      "end_index": 16872,
+      "document_type": "pdf",
+      "text_hash": "a32d8012cc0769d9bde8acb5a68763f2e17cc414c80fe870d29cdbd100e76fcd"
+    },
+    {
+      "id": "congestion_control.pdf::chunk_9",
+      "source": "congestion_control.pdf",
+      "chunk_index": 9,
+      "start_page": 38,
+      "end_page": 41,
+      "start_index": 16874,
+      "end_index": 19216,
+      "document_type": "pdf",
+      "text_hash": "00608c0da0f96d6504ddfe9cbaabb30baaf31c9b7a2818cea824b0b8438d2118"
+    },
+    {
+      "id": "rag_visualization.png::chunk_0",
+      "source": "rag_visualization.png",
+      "chunk_index": 0,
+      "start_page": 1,
+      "end_page": 1,
+      "start_index": 0,
+      "end_index": 46,
+      "document_type": "image",
+      "text_hash": "10c684210ee75fc8c3c134e54025845d451d964bb640ff64bf8463ce139f1662"
+    }
+  ]
+}
