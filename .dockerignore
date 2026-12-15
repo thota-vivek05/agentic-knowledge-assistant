@@ -1,0 +1,59 @@
+
+# Git
+.git
+.gitignore
+
+# Virtual environments
+.venv
+venv
+env
+ENV
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Testing and coverage
+.pytest_cache
+.coverage
+.coverage.*
+htmlcov
+coverage.xml
+
+# Local data
+data/raw
+data/processed
+vectorstore
+backups
+.cache
+
+# Evaluation artifacts
+evaluation/results
+evaluation/reports
+
+# Development files
+tests
+scripts
+requirements-dev.txt
+.vscode
+.idea
+
+# Logs and temporary files
+*.log
+logs
+temp
+tmp
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
